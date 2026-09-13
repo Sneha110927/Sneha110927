@@ -1,7 +1,7 @@
 <!-- Animated Header -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Sneha%20Jhawar&fontSize=55&fontAlignY=35&animation=twinkling&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1F3A&height=180&section=header&text=Sneha%20Jhawar&fontSize=55&fontAlignY=35&animation=twinkling&fontColor=ffffff" />
 </p>
 
 <!-- Typing Animation -->
@@ -202,23 +202,6 @@ Worked on **Acting Office**, an accounting practice management platform.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sneha-jhawar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneha-jhawar&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sneha-jhawar&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🐍 Watch My Contributions Get Eaten!
 
 <p align="center">
@@ -248,8 +231,6 @@ Worked on **Acting Office**, an accounting practice management platform.
 ---
 
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=twinkling"/>
 
 ### 🔐 Building secure systems.
 
