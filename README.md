@@ -1,40 +1,59 @@
-<!--
-  GitHub Profile README for Sneha Jhawar
-  Replace `sneha-jhawar` with your actual GitHub username.
--->
-
 <h1 align="center">Hi 👋, I'm Sneha Jhawar</h1>
 
 <h3 align="center">
-  Full Stack Developer · React Developer · Frontend Developer · Software Engineer  
+  Research Assistant · Cryptography & Network Security · Full Stack Developer
 </h3>
 
 <p align="center">
-  🌍 Jodhpur, India · 💻 Assistant System Engineer L1 @ Capsitech IT Services  
+  🌍 India · 🔐 Research Assistant @ Ashoka University
 </p>
 
 ---
 
 ### 🧩 About Me
 
-- 🔭 Currently working on **Acting Office** – an accounting practice management platform at **Capsitech**  
-- ✉️ Building **email workflows**: summary modals, AI-based translation & interactive UI using **React + TypeScript + .NET APIs**  
-- 🧱 Previously a **Full Stack Intern** at Capsitech (React · Express.js · MongoDB · REST APIs)  
-- 🎓 **B.Tech CSE (8.35 CGPA)** – NSHM Knowledge Campus, Durgapur  
-- 🌱 Exploring deeper **full-stack patterns, clean architecture, and 3D/animated frontends**  
-- 💬 Ask me about: `React`, `JavaScript`, `Full Stack`, `REST APIs`, `Frontend Architecture`  
-- ⚡ Fun fact: I love turning boring dashboards into playful, interactive experiences.
+* 🔬 Currently working as a **Research Assistant at Ashoka University**
+* 🔐 Working on **Online Key Management Framework (OKMF) and Identity-Based Encryption**
+* 🛡️ My current research involves **Cryptography, Network Security, Key Management, and Identity-Based Encryption**
+* 💻 Developing web-based components and interfaces related to the research project
+* ⚛️ Experienced in building full-stack applications using **React, TypeScript, JavaScript, C#, and .NET**
+* 🚀 Previously worked as an **Assistant System Engineer L1 at Capsitech IT Services**
+* 🧩 Worked on **Acting Office**, an accounting practice management platform, contributing to email workflows, AI-based translation, summary interfaces, and React/.NET API integration
+* 🌱 Currently deepening my knowledge of **Cryptography, Network Security, Secure Web Applications, and Cybersecurity**
+* ⚡ Fun fact: I enjoy combining **software development with cybersecurity and research** to build practical solutions.
+
+---
+
+### 🔐 Current Research
+
+#### Online Key Management Framework (OKMF) & Identity-Based Encryption
+
+Currently working on a research project at **Ashoka University** focused on secure key management and identity-based cryptographic systems.
+
+**Areas involved:**
+
+* 🔑 Cryptography
+* 🪪 Identity-Based Encryption (IBE)
+* 🔐 Key Management
+* 🌐 Network Security
+* 🛡️ Secure Communication
+* 💻 Web Application Development
+* 🔒 Secure API & Application Design
+
+This project allows me to work across **cryptographic concepts, network security principles, and practical web development**, connecting theoretical security research with software implementation.
 
 ---
 
 ### 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,html,css,java,c,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,html,css,cs,dotnet,java,c,git,github,vscode" />
 </p>
 
 <p align="center">
-  <em>Also familiar with: SQL · Tailwind CSS · Bootstrap · .NET API integration</em>
+  <em>
+    Also familiar with: SQL · REST APIs · Tailwind CSS · Bootstrap · Cryptography · Network Security
+  </em>
 </p>
 
 ---
@@ -42,32 +61,62 @@
 ### 🚀 Featured Projects
 
 #### 🏥 Medvista – Healthcare Web Platform
-A full-stack web app combining **e-commerce** for medical products with **doctor appointment booking**.
 
-- Built with **React, Node.js, Express.js**
-- Secure **role-based authentication**
-- REST APIs for product & appointment flows
+A full-stack healthcare platform combining medical product e-commerce with doctor appointment booking.
 
+* Built with **React, Node.js, and Express.js**
+* Implemented **role-based authentication**
+* Developed REST APIs for products and appointments
+* Designed responsive and user-friendly interfaces
 
 ---
 
 #### 🪐 Planetary Weight Calculator
-A playful, interactive app that shows your weight across different planets.
 
-- Built with **HTML, CSS, JavaScript**
-- Uses gravity-based calculations
-- Clean grid layout + custom styling
+An interactive web application that calculates a person's weight across different planets.
 
+* Built with **HTML, CSS, and JavaScript**
+* Uses planetary gravity calculations
+* Interactive UI with a clean grid-based design
 
-
+---
 
 ### 🎓 Education & Highlights
 
-- 🎓 **B.Tech in Computer Science Engineering** – NSHM Knowledge Campus, Durgapur (2021–2025, **8.35/10 CGPA**)  
-- 📝 Research paper at **TECHNOVA 2024**: _Automatic Text Summarization using Genetic Algorithms_  
-- 📚 NPTEL: Effective Writing · Enhancing Soft Skills & Personality  
-- 💬 Active in **debate** & **cultural dance** events  
-- 🧪 Attended **Google DevFest 2024**
+* 🎓 **B.Tech in Computer Science Engineering** – NSHM Knowledge Campus, Durgapur
+* 📊 **8.35/10 CGPA**
+* 📅 2021–2025
+* 📝 Research paper at **TECHNOVA 2024**: *Automatic Text Summarization using Genetic Algorithms*
+* 📚 NPTEL: Effective Writing · Enhancing Soft Skills & Personality
+* 🧪 Attended **Google DevFest 2024**
+* 💬 Active in debate & cultural activities
+
+---
+
+### 💼 Experience
+
+#### 🔬 Research Assistant — Ashoka University
+
+**Research Area:** Cryptography · Network Security · Web Development
+
+Working on:
+
+**Online Key Management Framework (OKMF) and Identity-Based Encryption**
+
+---
+
+#### 💻 Assistant System Engineer L1 — Capsitech IT Services
+
+Worked on **Acting Office**, an accounting practice management platform.
+
+Key contributions included:
+
+* React & TypeScript frontend development
+* Email workflow interfaces
+* Email summary modal
+* AI-based email translation
+* Integration with **.NET APIs**
+* Interactive and responsive UI components
 
 ---
 
@@ -85,5 +134,7 @@ A playful, interactive app that shows your weight across different planets.
 ---
 
 <p align="center">
-  <sub>✨ Always happy to collaborate on React, full-stack apps, or fun UI experiments.</sub>
+  <sub>
+    🔐 Exploring the intersection of Cryptography, Network Security & Software Development
+  </sub>
 </p>
